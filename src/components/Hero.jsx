@@ -8,16 +8,16 @@ function Hero() {
   const [charIndex, setCharIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
 
-  const roles = [
-    'Full Stack Engineer',
-    'Cloud Native Architect',
-    'AI/ML Enthusiast',
-    'Microservices Specialist',
-    'Kubernetes Expert',
-  ];
-
   // Typing animation
   useEffect(() => {
+    const roles = [
+      'Full Stack Engineer',
+      'Cloud Native Architect',
+      'AI/ML Enthusiast',
+      'Microservices Specialist',
+      'Kubernetes Expert',
+    ];
+
     const currentFullRole = roles[roleIndex];
     let timeout;
 
@@ -39,7 +39,7 @@ function Hero() {
     }
 
     return () => clearTimeout(timeout);
-  }, [charIndex, isDeleting, roleIndex, roles]);
+  }, [charIndex, isDeleting, roleIndex]);
 
   // Particle canvas animation
   useEffect(() => {
